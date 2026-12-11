@@ -1,9 +1,0 @@
-$kind: http-request
-url: http://localhost:5000/api/v1/shops/6acb8b13e6042ea7de8ed6d7/products/6acf3724b604ce21e02951a1
-method: GET
-auth:
-  type: bearer
-  credentials:
-    token: "{{json_web_token_0zcp}}"
-settings: {}
-order: 3000

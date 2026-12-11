@@ -1,5 +1,0 @@
-$kind: http-request
-url: http://localhost:5000/api/v1/shops/6acb8b13e6042ea7de8ed6d7/products/6acbdeb775b08706eb88787d/reactivate
-method: PATCH
-settings: {}
-order: 8000
