@@ -1,4 +1,5 @@
-import { app } from "./app.js";
+
+import app from "./app.js";
 import { connectDB } from "./config/db/db.js";
 const PORT = process.env.PORT
 
