@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:4000/api/user/profile/update
+method: PUT
+body:
+  type: json
+  content: |-
+    {
+        "email":"hs0029412@gmail.com"
+        // "password":"hassan123"
+    }
+auth:
+  type: noauth
+settings: {}
+order: 4000

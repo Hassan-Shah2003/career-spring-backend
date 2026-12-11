@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://localhost:5000/api/v1/shops/6acb8b13e6042ea7de8ed6d7/products/6acf3820b604ce21e02951a6/restock
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "entries": [{ "unitName": "carton", "quantity": 2 }, { "unitName": "packet", "quantity": 5 }],
+      "totalAmountPaid": 2200,
+      "note": "Market se aaya",
+      "priceUpdates": [{ "unitName": "carton", "costPrice": 1050, "sellPrice": 1550 }]
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0zcp}}"
+settings: {}
+order: 4000

@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://localhost:4000/api/auth/register
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "fullName":"hassan1234",
+        "email":"hs002941@gmail.com",
+        "role":"job Seeker",
+        "phoneNumber":"034924342411",
+        "password":"hassan123",
+        "location":"karachi"
+    }
+auth:
+  type: noauth
+settings: {}
+order: 2000

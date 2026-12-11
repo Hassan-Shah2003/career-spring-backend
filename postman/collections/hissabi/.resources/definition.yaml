@@ -1,0 +1,17 @@
+$kind: collection
+description: ""
+variables:
+  - key: json_web_token_0vhl
+    secret: true
+  - key: json_web_token_0xvc
+    secret: true
+  - key: json_web_token_0zcp
+    secret: true
+  - key: json_web_token_073d
+    secret: true
+  - key: json_web_token_141l
+    secret: true
+  - key: json_web_token_0332
+    secret: true
+  - key: bearer_token_0dsk
+    secret: true

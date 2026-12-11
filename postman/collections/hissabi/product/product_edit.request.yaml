@@ -1,0 +1,20 @@
+$kind: http-request
+url: http://localhost:5000/api/v1/shops/6acb8b13e6042ea7de8ed6d7/products/6acf3820b604ce21e02951a6
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+      "name": "Tapal Tea",
+      "lowStockThreshold": 30,
+      "prices": [
+        { "unitName": "carton", "costPrice": 1100, "sellPrice": 1600 },
+        { "unitName": "box", "costPrice": 200, "sellPrice": 400 }
+      ]
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_073d}}"
+settings: {}
+order: 5000

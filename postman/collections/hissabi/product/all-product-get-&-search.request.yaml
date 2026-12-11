@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:5000/api/v1/shops/6acb8b13e6042ea7de8ed6d7/products?lowStock=true
+method: GET
+queryParams:
+  lowStock: "true"
+body:
+  type: text
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0xvc}}"
+settings: {}
+order: 2000

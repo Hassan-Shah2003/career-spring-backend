@@ -1,0 +1,22 @@
+$kind: http-request
+url: http://localhost:5000/api/v1/shops/6acb8b13e6042ea7de8ed6d7/products/6ad1c77f571f832d0b75366a/adjust-stock
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "direction": "increase",
+        "reason": "count_correction",
+        "entries": [
+            {
+                "unitName": "packet",
+                "quantity": 2
+            }
+        ]
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0332}}"
+settings: {}
+order: 7000

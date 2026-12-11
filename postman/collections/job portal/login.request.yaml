@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:4000/api/auth/login
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "email":"hs002941@gmail.com",
+        "password":"hassan123"
+    }
+auth:
+  type: noauth
+settings: {}
+order: 3000

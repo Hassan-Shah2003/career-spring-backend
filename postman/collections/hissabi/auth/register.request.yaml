@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:5000/api/v1/auth/register
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "shopName": "Hassan General Store",
+        "ownerName": "Hassan",
+        "phone": "03001234567",
+        "email": "hassan@example.com",
+        "password": "Hassan12345",
+        "address": "Karachi",
+        "businessType": "Grocery"
+    }
+settings: {}
+order: 1000

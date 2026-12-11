@@ -1,0 +1,11 @@
+workspace:
+  id: b99a91db-45ad-44dc-9933-7248d2ac6930
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/hissabi: 51999880-187415e6-646a-4203-a733-4366a2bc15c9
+    ../postman/collections/interview-Ai: 51999880-f8207728-aac8-437e-80c6-d9ea49fadcef
+    ../postman/collections/zephyrAi: 51999880-83aded05-a63c-41cc-8303-ff3ac4eab489
+    ../postman/collections/job portal: 51999880-cd6e7bee-51a5-4508-98d1-44809341780c

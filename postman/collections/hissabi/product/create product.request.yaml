@@ -1,0 +1,24 @@
+$kind: http-request
+url: http://localhost:5000/api/v1/shops/6acb8b13e6042ea7de8ed6d7/products/
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "name": "Cafe Biscuits",
+      "category": "Snacks",
+      "measurementType": "count",
+      "packagingLevels": [
+        { "unitName": "carton", "quantityInNextUnit": 12, "costPrice": 1000, "sellPrice": 1500 },
+        { "unitName": "box", "quantityInNextUnit": 6, "costPrice": 200, "sellPrice": 400 },
+        { "unitName": "packet", "costPrice": 40, "sellPrice": 80 }
+      ],
+      "startingStock": [{ "unitName": "carton", "quantity": 5 }],
+      "lowStockThreshold": 20
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0vhl}}"
+settings: {}
+order: 1000
