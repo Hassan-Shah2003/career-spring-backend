@@ -26,9 +26,6 @@ app.use(cors({
     credentials: true
 }));
 app.use(cookieParser());
-console.log(process.env.CLOUD_NAME,"...........CLOUD_NAME,");
-console.log(process.env.API_KEY,"...........API_KEY,");
-console.log(process.env.API_SECRET,"...........API_SECRET,");
 // app.use(cors(corsOprion));
 app.use('/api/auth',authRoutes)
 app.use('/api/user',userRoutes)
