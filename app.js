@@ -5,9 +5,10 @@ import express from "express";
 import authRoutes from './routes/auth.routes.js'
 import userRoutes from './routes/user.routes.js'
 import jobRoutes from './routes/job.routes.js'
+import { connectDB } from "./config/db/db.js";
 // import { Cross } from "lucide-react";
 import cors from 'cors'
-export const app = express();
+const app = express();
 
 app.get('/home',(req,res) => {
     return res.status(200).json({
@@ -30,3 +31,4 @@ app.use(cookieParser());
 app.use('/api/auth',authRoutes)
 app.use('/api/user',userRoutes)
 app.use('/api/v1/jobs',jobRoutes)
+export default app;
